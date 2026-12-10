@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article and this archive."
+title: "cloud-censored-benchmarks: identification and ranking robustness under cloud-censored targets"
+authors:
+  - family-names: Bui
+    given-names: Cao Vu
+    orcid: "https://orcid.org/0009-0000-7766-943X"
+    affiliation: "Department of Artificial Intelligence, FPT University, Da Nang, Vietnam"
+  - family-names: Le
+    given-names: Thien-Nhat-Quang
+    affiliation: "Department of Software Engineering, FPT University, Da Nang, Vietnam"
+license: MIT
+repository-code: "https://github.com/vubcfe/cloud-censored-benchmarks"
+doi: "10.5281/zenodo.25074079"
+version: "1.0.0"
+date-released: "2026-12-11"

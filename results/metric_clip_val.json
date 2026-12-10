@@ -1,0 +1,44 @@
+{
+ "contextformer_contextformer6M|simvp_simvp6M": {
+  "c": 0.025,
+  "share_outside": 7.962315133022032e-05,
+  "D_interp": 0.003357996770294821,
+  "D_clipped": -0.00033797913567078843,
+  "still_reversed": true
+ },
+ "contextformer_contextformer6M|predrnn_predrnn1M": {
+  "c": 0.0475,
+  "share_outside": 0.00011558199386644886,
+  "D_interp": -0.006323336123933649,
+  "D_clipped": 0.00030465653700406013,
+  "still_reversed": true
+ },
+ "contextformer_contextformer6M|convlstm_convlstm1M": {
+  "c": 0.0575,
+  "share_outside": 0.0004109582004140404,
+  "D_interp": -0.008204986881827825,
+  "D_clipped": 0.00019873428186880626,
+  "still_reversed": true
+ },
+ "simvp_simvp6M|predrnn_predrnn1M": {
+  "c": 0.065,
+  "share_outside": 0.0004777389079813219,
+  "D_interp": -0.009681332894228468,
+  "D_clipped": 0.00019278383054889564,
+  "still_reversed": true
+ },
+ "simvp_simvp6M|convlstm_convlstm1M": {
+  "c": 0.08,
+  "share_outside": 0.0024426328037109525,
+  "D_interp": -0.01156298365212265,
+  "D_clipped": 0.00026613315272476507,
+  "still_reversed": true
+ },
+ "predrnn_predrnn1M|convlstm_convlstm1M": {
+  "c": 0.015,
+  "share_outside": 5.1369775051755045e-06,
+  "D_interp": -0.0018816507578941805,
+  "D_clipped": 0.00036969863289126165,
+  "still_reversed": true
+ }
+}

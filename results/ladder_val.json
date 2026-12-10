@@ -1,0 +1,324 @@
+{
+ "n_cubes": 952,
+ "n_cells": 9748480,
+ "n_used": 9748320,
+ "share_hidden_dropped": 3.0247239041472557e-05,
+ "calibration": {
+  "class_means": {
+   "10": -0.00011701157267176488,
+   "20": -1.0966259402672163e-05,
+   "30": 0.0018392478392406262,
+   "40": 0.002321187443859199
+  },
+  "class_upper": 0.0037325071153456396,
+  "global_mean": 0.0010729678768421228,
+  "global_upper": 0.0018165909606501123,
+  "cell_n": 4458716,
+  "cell_c": {
+   "0.5": 0.028826802968978882,
+   "0.9": 0.1065906286239624,
+   "0.95": 0.1528650403022766,
+   "0.99": 0.31594613194465637
+  },
+  "scene_n": 11126,
+  "scene_c": {
+   "0.5": 0.015075553214129766,
+   "0.9": 0.05882522805270094,
+   "0.95": 0.08365756423033774,
+   "0.99": 0.18259578585367406
+  },
+  "minicube_n": 952,
+  "minicube_c": {
+   "0.5": 0.0039747472569757,
+   "0.9": 0.01749552784659531,
+   "0.95": 0.02831972602372786,
+   "0.99": 0.06691815045630595
+  },
+  "hidden_mass_moved": 0.0,
+  "unweighted_cell_c95": 0.13023476768285036,
+  "median_gap_clear_loo": 15.0,
+  "median_gap_hidden": 20.0
+ },
+ "pairs": {
+  "contextformer_contextformer6M|simvp_simvp6M": {
+   "D0": -0.00017462741972204383,
+   "S": {
+    "cell": 0.08661238536963921,
+    "scene": 0.05700145807881826,
+    "minicube": 0.04724014471549298,
+    "class": 0.01144476544613748,
+    "global": 0.0018255702793939514
+   },
+   "delta_star": {
+    "cell": 0.0020161945543559303,
+    "scene": 0.003063560575601054,
+    "minicube": 0.0036965894320127395,
+    "class": 0.015258278602903063,
+    "global": 0.09565636650264499
+   },
+   "q_star_cell": 0.042639668221132056,
+   "halfwidth_cell_q95": 0.01324000578020621,
+   "q_star_scene": 0.11998921445263347,
+   "halfwidth_scene_q95": 0.004768603140451643,
+   "q_star_minicube": 0.4684873949579832,
+   "halfwidth_minicube_q95": 0.0013378279556640167,
+   "robust_class": true,
+   "robust_global": true,
+   "halfwidth_class": 4.271766846117006e-05,
+   "halfwidth_global": 3.3163144675785523e-06,
+   "global_share_outside_pm1": 0.019296431719802276
+  },
+  "contextformer_contextformer6M|predrnn_predrnn1M": {
+   "D0": -0.001657562779359281,
+   "S": {
+    "cell": 0.0890282273056698,
+    "scene": 0.058714514023526385,
+    "minicube": 0.05194098967314545,
+    "class": 0.0214100990932032,
+    "global": 0.0214100990932032
+   },
+   "delta_star": {
+    "cell": 0.018618395867506153,
+    "scene": 0.028230886466932354,
+    "minicube": 0.031912421957879536,
+    "class": 0.07741966873406424,
+    "global": 0.07741966873406424
+   },
+   "q_star_cell": 0.3568256063523231,
+   "halfwidth_cell_q95": 0.013609303555121455,
+   "q_star_scene": 0.7113967283839655,
+   "halfwidth_scene_q95": 0.004911913228176225,
+   "q_star_minicube": 0.9600840336134454,
+   "halfwidth_minicube_q95": 0.001470954596944757,
+   "robust_class": true,
+   "robust_global": true,
+   "halfwidth_class": 7.991334720563617e-05,
+   "halfwidth_global": 3.88933924793361e-05,
+   "global_share_outside_pm1": 1.5124076982308043e-06
+  },
+  "contextformer_contextformer6M|convlstm_convlstm1M": {
+   "D0": -0.0029735924757390625,
+   "S": {
+    "cell": 0.09687938273991147,
+    "scene": 0.06848144510402376,
+    "minicube": 0.060013163001044485,
+    "class": 0.014747780114842143,
+    "global": 0.009483220328019086
+   },
+   "delta_star": {
+    "cell": 0.030693759514572438,
+    "scene": 0.043421871007864335,
+    "minicube": 0.049549004369046655,
+    "class": 0.2016298353096846,
+    "global": 0.3135635757563596
+   },
+   "q_star_cell": 0.5223266367712043,
+   "halfwidth_cell_q95": 0.014809470746996246,
+   "q_star_scene": 0.8366888369584756,
+   "halfwidth_scene_q95": 0.005728990892376216,
+   "q_star_minicube": 0.9842436974789915,
+   "halfwidth_minicube_q95": 0.0016995563340069014,
+   "robust_class": true,
+   "robust_global": true,
+   "halfwidth_class": 5.5046194214201234e-05,
+   "halfwidth_global": 1.7227132325732866e-05,
+   "global_share_outside_pm1": 0.4780083632364693
+  },
+  "contextformer_contextformer6M|persistence": {
+   "D0": -0.018524741063400012,
+   "S": {
+    "cell": 0.12029906560616566,
+    "scene": 0.08513844583272494,
+    "minicube": 0.07926662863625267,
+    "class": 0.00979301671944325,
+    "global": 0.005875934300973789
+   },
+   "delta_star": {
+    "cell": 0.1539890685771924,
+    "scene": 0.2175837353173717,
+    "minicube": 0.23370163941762126,
+    "class": 1.891627635702962,
+    "global": 3.1526460498937166
+   },
+   "q_star_cell": 0.9507329514117093,
+   "halfwidth_cell_q95": 0.01838952151221273,
+   "q_star_scene": 0.9924501168434298,
+   "halfwidth_scene_q95": 0.007122475000722317,
+   "q_star_minicube": 1.0,
+   "halfwidth_minicube_q95": 0.0022448092058032568,
+   "robust_class": true,
+   "robust_global": true,
+   "halfwidth_class": 3.6552504586020744e-05,
+   "halfwidth_global": 1.0674169136522921e-05,
+   "global_share_outside_pm1": 1.0
+  },
+  "simvp_simvp6M|predrnn_predrnn1M": {
+   "D0": -0.0014829353596372374,
+   "S": {
+    "cell": 0.08558813078539214,
+    "scene": 0.06449106189792125,
+    "minicube": 0.053796075476916845,
+    "class": 0.02323566937259715,
+    "global": 0.02323566937259715
+   },
+   "delta_star": {
+    "cell": 0.01732641367476084,
+    "scene": 0.022994432344508146,
+    "minicube": 0.02756586510243753,
+    "class": 0.06382150373451811,
+    "global": 0.06382150373451811
+   },
+   "q_star_cell": 0.33585071160053226,
+   "halfwidth_cell_q95": 0.01308343306190549,
+   "q_star_scene": 0.641290670501528,
+   "halfwidth_scene_q95": 0.005395165153008034,
+   "q_star_minicube": 0.9474789915966386,
+   "halfwidth_minicube_q95": 0.00152349011865807,
+   "robust_class": true,
+   "robust_global": true,
+   "halfwidth_class": 8.672730126303763e-05,
+   "halfwidth_global": 4.220970694691465e-05,
+   "global_share_outside_pm1": 1.3233567359519538e-06
+  },
+  "simvp_simvp6M|convlstm_convlstm1M": {
+   "D0": -0.0027989650560170105,
+   "S": {
+    "cell": 0.08945075904110351,
+    "scene": 0.06628483831879471,
+    "minicube": 0.056644020730963224,
+    "class": 0.007657650048625135,
+    "global": 0.007657650048625135
+   },
+   "delta_star": {
+    "cell": 0.03129056797305497,
+    "scene": 0.04222632395292995,
+    "minicube": 0.04941324821045087,
+    "class": 0.36551227050647744,
+    "global": 0.36551227050647744
+   },
+   "q_star_cell": 0.5291898148921373,
+   "halfwidth_cell_q95": 0.013673893885887523,
+   "q_star_scene": 0.8300377494157829,
+   "halfwidth_scene_q95": 0.005545228119152121,
+   "q_star_minicube": 0.9842436974789915,
+   "halfwidth_minicube_q95": 0.0016041431479832395,
+   "robust_class": true,
+   "robust_global": true,
+   "halfwidth_class": 2.85822332933202e-05,
+   "halfwidth_global": 1.3910817858154314e-05,
+   "global_share_outside_pm1": 0.563637862294901
+  },
+  "simvp_simvp6M|persistence": {
+   "D0": -0.018350113643677973,
+   "S": {
+    "cell": 0.1459133203312709,
+    "scene": 0.1020032299835601,
+    "minicube": 0.09232992764581385,
+    "class": 0.020179584545462443,
+    "global": 0.004050364021579836
+   },
+   "delta_star": {
+    "cell": 0.12576037336424953,
+    "scene": 0.1798973782167042,
+    "minicube": 0.1987450235428615,
+    "class": 0.9093405071019739,
+    "global": 4.530485049222946
+   },
+   "q_star_cell": 0.9262800818400683,
+   "halfwidth_cell_q95": 0.022305045593078724,
+   "q_star_scene": 0.9897537300017976,
+   "halfwidth_scene_q95": 0.008533341764051591,
+   "q_star_minicube": 1.0,
+   "halfwidth_minicube_q95": 0.002614758254720065,
+   "robust_class": true,
+   "robust_global": true,
+   "halfwidth_class": 7.532044290065748e-05,
+   "halfwidth_global": 7.357854668944366e-06,
+   "global_share_outside_pm1": 1.0
+  },
+  "predrnn_predrnn1M|convlstm_convlstm1M": {
+   "D0": -0.0013160296963797757,
+   "S": {
+    "cell": 0.09394218285348357,
+    "scene": 0.07117700476464099,
+    "minicube": 0.06290829953157283,
+    "class": 0.030893319421222285,
+    "global": 0.030893319421222296
+   },
+   "delta_star": {
+    "cell": 0.014008932477461317,
+    "scene": 0.01848953465703501,
+    "minicube": 0.020919810361735784,
+    "class": 0.04259916775002572,
+    "global": 0.04259916775002571
+   },
+   "q_star_cell": 0.2790189082691743,
+   "halfwidth_cell_q95": 0.014360475567981604,
+   "q_star_scene": 0.5687578644616215,
+   "halfwidth_scene_q95": 0.005954494847821009,
+   "q_star_minicube": 0.9149159663865546,
+   "halfwidth_minicube_q95": 0.0017815458073527502,
+   "robust_class": true,
+   "robust_global": true,
+   "halfwidth_class": 0.00011530953455635781,
+   "halfwidth_global": 5.612052480506898e-05,
+   "global_share_outside_pm1": 0.0004852938201698094
+  },
+  "predrnn_predrnn1M|persistence": {
+   "D0": -0.016867178284040715,
+   "S": {
+    "cell": 0.14037914647585292,
+    "scene": 0.09442973321256433,
+    "minicube": 0.08745295816108235,
+    "class": 0.027286033394176994,
+    "global": 0.027286033394176994
+   },
+   "delta_star": {
+    "cell": 0.12015444392904963,
+    "scene": 0.1786214755692697,
+    "minicube": 0.1928714435590907,
+    "class": 0.6181616081889085,
+    "global": 0.6181616081889085
+   },
+   "q_star_cell": 0.9196379950139927,
+   "halfwidth_cell_q95": 0.021459063883630447,
+   "q_star_scene": 0.9894840913176344,
+   "halfwidth_scene_q95": 0.007899761471483756,
+   "q_star_minicube": 1.0,
+   "halfwidth_minicube_q95": 0.0024766438150863874,
+   "robust_class": true,
+   "robust_global": true,
+   "halfwidth_class": 0.00010184531379332437,
+   "halfwidth_global": 4.956756161585903e-05,
+   "global_share_outside_pm1": 0.8415318118889991
+  },
+  "convlstm_convlstm1M|persistence": {
+   "D0": -0.01555114858766095,
+   "S": {
+    "cell": 0.12815447091034166,
+    "scene": 0.09220776439197072,
+    "minicube": 0.08446533311182414,
+    "class": 0.02155046557317095,
+    "global": 0.0036072860270453
+   },
+   "delta_star": {
+    "cell": 0.12134690641062935,
+    "scene": 0.16865335246122848,
+    "minicube": 0.1841127953295667,
+    "class": 0.721615434936181,
+    "global": 4.311038401465153
+   },
+   "q_star_cell": 0.9210959391003356,
+   "halfwidth_cell_q95": 0.019590338360626312,
+   "q_star_scene": 0.9873269818443287,
+   "halfwidth_scene_q95": 0.007713876972157139,
+   "q_star_minicube": 1.0,
+   "halfwidth_minicube_q95": 0.0023920350922297683,
+   "robust_class": true,
+   "robust_global": true,
+   "halfwidth_class": 8.043726609087182e-05,
+   "halfwidth_global": 6.552963189209948e-06,
+   "global_share_outside_pm1": 1.0
+  }
+ }
+}
