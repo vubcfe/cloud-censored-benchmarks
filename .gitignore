@@ -3,3 +3,7 @@ __pycache__/
 manuscript/figures/
 manuscript/*.tex
 manuscript/figscripts/example/
+manuscript/ems/figures/
+manuscript/ems/Figure_*.pdf
+manuscript/ems/*.tex
+manuscript/ems/extras/

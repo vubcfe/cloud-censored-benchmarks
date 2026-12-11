@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "censorladder"
+version = "1.1.0"
+description = "Could the missing observations overturn the order of two models? A calibrated robustness test."
+readme = { text = "See https://github.com/vubcfe/cloud-censored-benchmarks", content-type = "text/plain" }
+requires-python = ">=3.9"
+dependencies = ["numpy"]
+authors = [{ name = "Cao Vu Bui" }, { name = "Thien-Nhat-Quang Le" }]
+license = { text = "MIT" }
+
+[project.urls]
+Homepage = "https://github.com/vubcfe/cloud-censored-benchmarks"
+
+[tool.setuptools]
+py-modules = ["censorladder"]

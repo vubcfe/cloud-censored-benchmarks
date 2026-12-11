@@ -1,6 +1,7 @@
 # Hashes of the analysis plan
 
-SHA-256, computed when each text was written and before the analysis it describes was run. Times are UTC+7.
+SHA-256, computed when each text was written and before the analysis it describes was run
+(the hash of the post hoc Addendum 11 was computed afterwards). Times are UTC+7.
 
 | Text | Written | SHA-256 |
 |---|---|---|
@@ -13,6 +14,11 @@ SHA-256, computed when each text was written and before the analysis it describe
 | `PREREG_ADDENDUM6_LADDER_CI.md` (original text) | 2026-12-11 05:41:52 | `0757b863c5603391ec9dc7b3f2cae9fbbbc43f9a85895dff32e6d5b4e697ee17` |
 | `PREREG_ADDENDUM7_WITHIN.md` | 2026-12-11 05:53:17 | `3dece780e1a9013d66c6ae7a422ca97cea22f146cf4614a5ac0d5bbf15e18c61` |
 | `PREREG_ADDENDUM8_METRIC.md` (original text) | 2026-12-11 06:02:17 | `1feadf7bf9284f519a864326d99247cb9707935b976ac773c6da933ebe12dbb4` |
+| `PREREG_ADDENDUM9_LST.md` | 2026-12-11 10:09:10 | `6c7d04ddc265955b8fca06cc7c6c94b2cf3ac815be7cea82ae7eaf9025c62022` |
+| `PREREG_ADDENDUM10_ADJUSTED.md` | 2026-12-11 10:25:03 | `6b072091502c49bf5842e3fc74b2388f738689bb19fa3223acbdc51211f776a1` |
+| `ADDENDUM11_POSTHOC.md` | 2026-12-11 10:29:59 | `3d6f1d4170fe6a4f0fbbc94b506c2ae73493727ac86880983677880fc77a183a` |
+| `ADDENDUM12_CHECKS.md` | 2026-12-11 10:55:46 | `ea714ae5bdc8c927465b55d06d81a47e66c8d4718f07fa518f2906ae7b430972` |
+| `ADDENDUM13_IMPLANT_LST.md` | 2026-12-11 10:57:00 | `102a393032654b6c5a1f53af2f9e9f04afe3e1a5bb552fc56184248319d7f9d1` |
 
 `python3 check_hashes.py` recomputes them. The hashes were stored locally and were not deposited with a third party at the
 time of writing.
